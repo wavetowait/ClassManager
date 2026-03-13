@@ -1,0 +1,7 @@
+<!DOCTYPE RCC>
+<RCC version="1.0" xmlns="http://www.qt.io/schema">
+    <qresource prefix="/">
+        <!-- 应用程序图标 -->
+        <file alias="icon.png">res/icon.png</file>
+    </qresource>
+</RCC>
